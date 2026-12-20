@@ -50,7 +50,8 @@ function renderBranches(onSelect) {
       <div class="branch-meta">
         <div>📍 ${branch.address}</div>
         <div>📞 <a href="${branch.phoneHref}" onclick="event.stopPropagation()">${branch.phone}</a></div>
-        <div>🕒 ${branch.hours}</div>
+        <div>🕒 ساعت کاری: ${branch.hours}</div>
+        ${branch.rating ? `<div>⭐ ${branch.rating}</div>` : ''}
       </div>
       <div class="branch-actions">
         <a class="btn btn-primary btn-sm" href="${branch.links.neshan}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">مسیریابی نشان</a>
