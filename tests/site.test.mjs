@@ -22,6 +22,8 @@ test('hero highlights the new Moallem branch with a dedicated address card', () 
   assert.match(hero, /hero-branch-card/i, 'Hero must include styled hero-branch-card');
   assert.match(hero, /بلوار معلم، بین میدان معلم و سروش، پلاک ۱۶۹/, 'Hero must display exact Moallem address');
   assert.match(hero, /۰۵۱-۳۶۰۵۸۹۰۶|36058906/, 'Hero must include Moallem phone');
+  assert.match(hero, /ما اینجاییم/, 'Hero branch card must include ما اینجاییم button');
+  assert.doesNotMatch(hero, /گوگل مپ|مسیریابی بلد|hero-branch-actions/, 'Old 3 routing buttons must be removed from hero card');
 });
 
 test('index.html contains valid LocalBusiness JSON-LD schema focused on Moallem branch', () => {
@@ -49,6 +51,8 @@ test('index.html covers adapted sections without shopping cart, branches section
   assert.doesNotMatch(html, /کلیک روی کارت‌ها = زوم|map-toolbar/i, 'Map toolbar label must be removed');
   assert.doesNotMatch(html, /add-to-cart|سبد خرید|تسویه حساب/i, 'Should not include e-commerce cart controls');
   assert.doesNotMatch(html, /32217149|۳۲۲۱۷۱۴۹|عبادی ۱۲/, 'Must not show Kashani branch phone or street address');
+  assert.doesNotMatch(html, /trust-grid|header-cta/, 'Trust 3-box section and header routing button must be removed');
+  assert.match(html, /swipe-controls/i, 'Mobile carousel arrows must be present');
 });
 
 test('branches data module exports only the Moallem branch with Mashhad routing links', async () => {

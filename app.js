@@ -53,8 +53,28 @@ function setupMobileMenu() {
   });
 }
 
+function setupCarousels() {
+  document.querySelectorAll('.swipe-wrap').forEach((wrap) => {
+    const track = wrap.querySelector('[data-carousel]');
+    const prevBtn = wrap.querySelector('[data-dir="prev"]');
+    const nextBtn = wrap.querySelector('[data-dir="next"]');
+    if (!track) return;
+
+    const getStep = () => Math.max(track.clientWidth * 0.82, 240);
+
+    prevBtn?.addEventListener('click', () => {
+      track.scrollBy({ left: getStep(), behavior: 'smooth' });
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      track.scrollBy({ left: -getStep(), behavior: 'smooth' });
+    });
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   renderProducts('all');
   setupProductFilters();
   setupMobileMenu();
+  setupCarousels();
 });

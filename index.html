@@ -35,7 +35,7 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="styles.css?v=20261220-4" />
+    <link rel="stylesheet" href="styles.css?v=20261220-5" />
 
     <!-- LocalBusiness / Optician / Organization / FAQ Structured Data -->
     <script type="application/ld+json">
@@ -119,15 +119,6 @@
           <a href="#products">محصولات</a>
           <a href="#care">مراقبت از عینک</a>
         </nav>
-
-        <a
-          href="https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-primary btn-sm header-cta"
-        >
-          مسیریابی شعبه معلم
-        </a>
       </div>
     </header>
 
@@ -151,35 +142,19 @@
               <p class="hero-branch-address">
                 مشهد، بلوار معلم، بین میدان معلم و سروش، پلاک ۱۶۹ (محله سید رضی)
               </p>
-              <div class="hero-branch-phones-row">
-                <a href="tel:+985136058906">۰۵۱-۳۶۰۵۸۹۰۶</a>
-                <span>·</span>
-                <a href="tel:+989153900911">۰۹۱۵-۳۹۰۰۹۱۱</a>
-              </div>
-              <div class="hero-branch-actions">
+              <div class="hero-branch-footer">
+                <div class="hero-branch-phones">
+                  <a href="tel:+985136058906">۰۵۱-۳۶۰۵۸۹۰۶</a>
+                  <span>·</span>
+                  <a href="tel:+989153900911">۰۹۱۵-۳۹۰۰۹۱۱</a>
+                </div>
                 <a
                   class="btn btn-primary btn-sm"
                   href="https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  نشان
-                </a>
-                <a
-                  class="btn btn-outline btn-sm"
-                  href="https://balad.ir/location?latitude=36.329&longitude=59.528&zoom=17"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  بلد
-                </a>
-                <a
-                  class="btn btn-outline btn-sm"
-                  href="https://www.google.com/maps/search/?api=1&query=36.329,59.528"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  گوگل مپ
+                  ما اینجاییم
                 </a>
               </div>
             </aside>
@@ -284,22 +259,29 @@
             <h2>چطور عمر و شفافیت عینک خود را بیشتر کنیم؟</h2>
           </div>
 
-          <div class="care-grid">
-            <article class="care-card">
-              <span class="care-num">۰۱</span>
-              <h3>شست‌وشوی اصولی</h3>
-              <p>همیشه از اسپری مخصوص و دستمال میکروفایبر تمیز استفاده کنید تا پوشش آنتی‌رفلکس عدسی خط نیفتد.</p>
-            </article>
-            <article class="care-card">
-              <span class="care-num">۰۲</span>
-              <h3>قرار دادن در قاب محافظ</h3>
-              <p>عینک را بدون قاب داخل کیف یا داشبورد خودرو نگذارید؛ گرمای مستقیم به فریم و پوشش عدسی آسیب می‌زند.</p>
-            </article>
-            <article class="care-card">
-              <span class="care-num">۰۳</span>
-              <h3>سرویس دوره‌ای رایگان</h3>
-              <p>اگر دسته یا پد بینی عینک شل شد، در شعبه بلوار معلم تنظیم و سرویس آن را با دقت انجام می‌دهیم.</p>
-            </article>
+          <div class="swipe-wrap">
+            <div class="care-grid" data-carousel>
+              <article class="care-card">
+                <span class="care-num">۰۱</span>
+                <h3>شست‌وشوی اصولی</h3>
+                <p>همیشه از اسپری مخصوص و دستمال میکروفایبر تمیز استفاده کنید تا پوشش آنتی‌رفلکس عدسی خط نیفتد.</p>
+              </article>
+              <article class="care-card">
+                <span class="care-num">۰۲</span>
+                <h3>قرار دادن در قاب محافظ</h3>
+                <p>عینک را بدون قاب داخل کیف یا داشبورد خودرو نگذارید؛ گرمای مستقیم به فریم و پوشش عدسی آسیب می‌زند.</p>
+              </article>
+              <article class="care-card">
+                <span class="care-num">۰۳</span>
+                <h3>سرویس دوره‌ای رایگان</h3>
+                <p>اگر دسته یا پد بینی عینک شل شد، در شعبه بلوار معلم تنظیم و سرویس آن را با دقت انجام می‌دهیم.</p>
+              </article>
+            </div>
+            <div class="swipe-controls" aria-label="پیمایش کارت‌های راهنمای نگهداری">
+              <button type="button" class="swipe-arrow" data-dir="prev" aria-label="مورد قبلی">→</button>
+              <span class="swipe-hint">برای دیدن بقیه بکشید</span>
+              <button type="button" class="swipe-arrow" data-dir="next" aria-label="مورد بعدی">←</button>
+            </div>
           </div>
         </div>
       </section>
@@ -312,40 +294,26 @@
             <h2>تجربه همراهان عینک فرهنگ</h2>
           </div>
 
-          <div class="testimonials-grid">
-            <article class="testimonial-card">
-              <p>«تنوع فریم‌های سبک خیلی خوب بود و با حوصله کمک کردن مدلی انتخاب کنم که دقیقاً به صورتم بیاد.»</p>
-              <span class="testimonial-author">مشتری عینک فرهنگ</span>
-            </article>
-            <article class="testimonial-card">
-              <p>«خیلی خوشحالم که شعبه بلوار معلم باز شده؛ هم دسترسیش برای غرب مشهد عالیه هم محیطش خیلی شیک و منظمه.»</p>
-              <span class="testimonial-author">مشتری شعبه بلوار معلم</span>
-            </article>
-            <article class="testimonial-card">
-              <p>«عدسی بلوکنترل رو خیلی دقیق تحویل گرفتم و تنظیم فریم هم عالی انجام شد. قطعاً دوباره برمی‌گردم.»</p>
-              <span class="testimonial-author">مراجعه‌کننده خدمات تخصصی</span>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3 Trust Features (mirroring Astra Eyewear Store 04 bottom row) -->
-      <section class="section">
-        <div class="container trust-grid">
-          <div class="trust-item">
-            <div class="trust-icon" aria-hidden="true">✦</div>
-            <h3>اصالت و کیفیت تضمینی</h3>
-            <p>ارائه فریم‌ها و عدسی‌های استاندارد با شفافیت کامل درباره ویژگی‌ها و نوع پوشش.</p>
-          </div>
-          <div class="trust-item">
-            <div class="trust-icon" aria-hidden="true">◎</div>
-            <h3>ساخت دقیق و تخصصی</h3>
-            <p>تطابق کامل نسخه با عدسی و تنظیم دقیق فریم روی صورت برای نهایت راحتی دید.</p>
-          </div>
-          <div class="trust-item">
-            <div class="trust-icon" aria-hidden="true">⌖</div>
-            <h3>دسترسی آسان در بلوار معلم</h3>
-            <p>حضور در محدوده میدان معلم و سید رضی برای مراجعه راحت و سریع ساکنان غرب مشهد.</p>
+          <div class="swipe-wrap">
+            <div class="testimonials-grid" data-carousel>
+              <article class="testimonial-card">
+                <p>«تنوع فریم‌های سبک خیلی خوب بود و با حوصله کمک کردن مدلی انتخاب کنم که دقیقاً به صورتم بیاد.»</p>
+                <span class="testimonial-author">مشتری عینک فرهنگ</span>
+              </article>
+              <article class="testimonial-card">
+                <p>«خیلی خوشحالم که شعبه بلوار معلم باز شده؛ هم دسترسیش برای غرب مشهد عالیه هم محیطش خیلی شیک و منظمه.»</p>
+                <span class="testimonial-author">مشتری شعبه بلوار معلم</span>
+              </article>
+              <article class="testimonial-card">
+                <p>«عدسی بلوکنترل رو خیلی دقیق تحویل گرفتم و تنظیم فریم هم عالی انجام شد. قطعاً دوباره برمی‌گردم.»</p>
+                <span class="testimonial-author">مراجعه‌کننده خدمات تخصصی</span>
+              </article>
+            </div>
+            <div class="swipe-controls" aria-label="پیمایش نظرات مشتریان">
+              <button type="button" class="swipe-arrow" data-dir="prev" aria-label="نظر قبلی">→</button>
+              <span class="swipe-hint">برای دیدن بقیه بکشید</span>
+              <button type="button" class="swipe-arrow" data-dir="next" aria-label="نظر بعدی">←</button>
+            </div>
           </div>
         </div>
       </section>
@@ -390,6 +358,6 @@
       </div>
     </footer>
 
-    <script type="module" src="app.js?v=20261220-4"></script>
+    <script type="module" src="app.js?v=20261220-5"></script>
   </body>
 </html>
