@@ -35,15 +35,7 @@
       rel="stylesheet"
     />
 
-    <!-- Leaflet Interactive Map (Free, No API Key Required) -->
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-      crossorigin=""
-    />
-
-    <link rel="stylesheet" href="styles.css?v=20261220-2" />
+    <link rel="stylesheet" href="styles.css?v=20261220-3" />
 
     <!-- LocalBusiness / Optician / Organization / FAQ Structured Data -->
     <script type="application/ld+json">
@@ -163,10 +155,17 @@
           <a href="#about">درباره ما</a>
           <a href="#products">محصولات</a>
           <a href="#care">مراقبت از عینک</a>
-          <a href="#branches">آدرس و نقشه</a>
+          <a href="#faq">سوالات متداول</a>
         </nav>
 
-        <a href="#branches" class="btn btn-primary btn-sm header-cta">مسیریابی شعبه معلم</a>
+        <a
+          href="https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm header-cta"
+        >
+          مسیریابی شعبه معلم
+        </a>
       </div>
     </header>
 
@@ -181,10 +180,6 @@
               مجموعه‌ای منتخب از عینک‌های آفتابی، فریم‌های طبی و عدسی‌های تخصصی، اکنون در فضایی مدرن
               با مشاوره حضوری و خدمات دقیق در <strong>بلوار معلم</strong>.
             </p>
-            <div class="hero-actions">
-              <a href="#branches" class="btn btn-primary">مشاهده روی نقشه و مسیریابی</a>
-              <a href="#products" class="btn btn-outline">معرفی محصولات</a>
-            </div>
 
             <aside class="hero-branch-card" aria-label="آدرس شعبه جدید بلوار معلم">
               <div class="hero-branch-top">
@@ -194,19 +189,35 @@
               <p class="hero-branch-address">
                 مشهد، بلوار معلم، بین میدان معلم و سروش، پلاک ۱۶۹ (محله سید رضی)
               </p>
-              <div class="hero-branch-footer">
-                <div class="hero-branch-phones">
-                  <a href="tel:+985136058906">۰۵۱-۳۶۰۵۸۹۰۶</a>
-                  <span>·</span>
-                  <a href="tel:+989153900911">۰۹۱۵-۳۹۰۰۹۱۱</a>
-                </div>
+              <div class="hero-branch-phones-row">
+                <a href="tel:+985136058906">۰۵۱-۳۶۰۵۸۹۰۶</a>
+                <span>·</span>
+                <a href="tel:+989153900911">۰۹۱۵-۳۹۰۰۹۱۱</a>
+              </div>
+              <div class="hero-branch-actions">
                 <a
-                  class="hero-branch-link"
+                  class="btn btn-primary btn-sm"
                   href="https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  مسیریابی نشان ←
+                  نشان
+                </a>
+                <a
+                  class="btn btn-outline btn-sm"
+                  href="https://balad.ir/location?latitude=36.329&longitude=59.528&zoom=17"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  بلد
+                </a>
+                <a
+                  class="btn btn-outline btn-sm"
+                  href="https://www.google.com/maps/search/?api=1&query=36.329,59.528"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  گوگل مپ
                 </a>
               </div>
             </aside>
@@ -239,7 +250,7 @@
               هدف ما ارائه انتخابی مطمئن، متناسب با فرم صورت و نیاز روزمره شما، در محیطی آرام و
               با دسترسی آسان برای ساکنان غرب مشهد و محله سید رضی است.
             </p>
-            <a href="#branches" class="btn btn-accent">آدرس و مسیریابی شعبه جدید</a>
+            <a href="#hero" class="btn btn-accent">مشاهده آدرس و مسیریابی</a>
           </div>
 
           <div class="split-media">
@@ -327,28 +338,6 @@
               <h3>سرویس دوره‌ای رایگان</h3>
               <p>اگر دسته یا پد بینی عینک شل شد، در شعبه بلوار معلم تنظیم و سرویس آن را با دقت انجام می‌دهیم.</p>
             </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Branch Location & Interactive Map (Focused on Moallem Blvd) -->
-      <section id="branches" class="section">
-        <div class="container">
-          <div class="section-head">
-            <span class="eyebrow">شعبه جدید عینک فرهنگ</span>
-            <h2>آدرس، تماس و مسیریابی شعبه بلوار معلم</h2>
-            <p>
-              مستقیم از دکمه‌های <strong>نشان</strong>، <strong>بلد</strong> و <strong>گوگل مپ</strong>
-              به پلاک ۱۶۹ بلوار معلم مسیریابی کنید.
-            </p>
-          </div>
-
-          <div class="branches-layout">
-            <div id="branch-cards" class="branch-cards"></div>
-
-            <div class="map-panel">
-              <div id="branches-map" aria-label="نقشه تعاملی شعبه بلوار معلم عینک فرهنگ مشهد"></div>
-            </div>
           </div>
         </div>
       </section>
@@ -446,7 +435,7 @@
               <li><a href="#hero">خانه</a></li>
               <li><a href="#about">درباره ما</a></li>
               <li><a href="#products">محصولات و خدمات</a></li>
-              <li><a href="#branches">آدرس و نقشه</a></li>
+              <li><a href="#faq">سوالات متداول</a></li>
             </ul>
           </div>
 
@@ -468,11 +457,6 @@
       </div>
     </footer>
 
-    <script
-      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-      crossorigin=""
-    ></script>
-    <script type="module" src="app.js?v=20261220-2"></script>
+    <script type="module" src="app.js?v=20261220-3"></script>
   </body>
 </html>

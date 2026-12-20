@@ -37,16 +37,15 @@ test('index.html contains valid LocalBusiness JSON-LD schema focused on Moallem 
   assert.doesNotMatch(addresses, /عبادی|کاشانی/, 'Schema should not include Kashani branch address');
 });
 
-test('index.html covers adapted sections without shopping cart or Kashani branch details', () => {
+test('index.html covers adapted sections without shopping cart, branches section, or Kashani details', () => {
   const html = read('index.html');
   assert.match(html, /id="hero"/i, 'Hero section missing');
   assert.match(html, /id="about"/i, 'About section missing');
   assert.match(html, /id="featured"/i, 'Featured editorial section missing');
   assert.match(html, /id="products"/i, 'Products showcase section missing');
   assert.match(html, /id="care"/i, 'Eyewear care section missing');
-  assert.match(html, /id="branches"/i, 'Branches & map section missing');
-  assert.match(html, /id="branches-map"/i, 'Interactive map container missing');
   assert.match(html, /id="testimonials"/i, 'Testimonials section missing');
+  assert.doesNotMatch(html, /id="branches"|id="branches-map"|hero-actions/i, 'Old branches section and hero-actions buttons must be removed');
   assert.doesNotMatch(html, /کلیک روی کارت‌ها = زوم|map-toolbar/i, 'Map toolbar label must be removed');
   assert.doesNotMatch(html, /add-to-cart|سبد خرید|تسویه حساب/i, 'Should not include e-commerce cart controls');
   assert.doesNotMatch(html, /32217149|۳۲۲۱۷۱۴۹|عبادی ۱۲/, 'Must not show Kashani branch phone or street address');

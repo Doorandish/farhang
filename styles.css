@@ -358,30 +358,33 @@ p {
   line-height: 1.55;
 }
 
-.hero-branch-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  padding-top: 0.65rem;
-  border-top: 1px solid var(--border);
-}
-
-.hero-branch-phones {
+.hero-branch-phones-row {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  font-size: 0.82rem;
+  font-size: 0.86rem;
   font-weight: 700;
   color: var(--ink-primary);
   direction: ltr;
+  margin-bottom: 0.75rem;
 }
 
-.hero-branch-link {
-  font-size: 0.82rem;
-  font-weight: 700;
+.hero-branch-phones-row a:hover {
   color: var(--accent-dark);
+}
+
+.hero-branch-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--border);
+}
+
+.hero-branch-actions .btn {
+  width: 100%;
+  padding: 0.5rem 0.35rem;
+  font-size: 0.8rem;
 }
 
 /* Split editorial sections — compact image on mobile */
