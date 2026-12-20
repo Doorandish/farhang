@@ -115,4 +115,6 @@ test('technical and local SEO tags and gzip are configured without FAQ', () => {
 
   const nginx = read('nginx.conf');
   assert.match(nginx, /gzip\s+on;/i, 'nginx.conf should enable gzip for Core Web Vitals');
+  assert.match(html, /rel="icon"[^>]*favicon-32x32\.png/i, 'Favicon link is required');
+  assert.match(html, /class="brand-logo"[^>]*logo-mark\.png/i, 'Header logo mark is required');
 });
