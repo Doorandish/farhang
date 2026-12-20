@@ -1,0 +1,11 @@
+{
+  "name": "farhang-optics-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-page RTL Persian website for Farhang Optics (Mashhad) with Kashani & Moallem branches, interactive Leaflet map, and LocalBusiness SEO schema.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "npx --yes serve -l 3000 ."
+  }
+}

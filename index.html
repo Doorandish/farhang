@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>عینک فرهنگ مشهد | شعبه خیابان کاشانی و شعبه جدید بلوار معلم</title>
+    <meta
+      name="description"
+      content="عینک فرهنگ مشهد با دو شعبه فعال در خیابان کاشانی (آیت‌الله عبادی) و بلوار معلم. عرضه انواع عینک طبی، آفتابی، عدسی‌های تخصصی و تعمیرات حرفه‌ای با مشاوره حضوری."
+    />
+    <meta name="keywords" content="عینک فرهنگ, عینک فرهنگ مشهد, عینک فرهنگ بلوار معلم, عینک فرهنگ کاشانی, عینک فروشی مشهد" />
+    <meta property="og:title" content="عینک فرهنگ مشهد | شعبه کاشانی و بلوار معلم" />
+    <meta
+      property="og:description"
+      content="معرفی محصولات و خدمات تخصصی عینک فرهنگ در دو شعبه مشهد همراه با آدرس دقیق، شماره تماس و مسیریابی مستقیم در نشان، بلد و گوگل مپ."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta name="theme-color" content="#faf8f5" />
+
+    <!-- Vazirmatn Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Leaflet Interactive Map (Free, No API Key Required) -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- LocalBusiness / Optician Structured Data for BOTH Mashhad Branches -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Optician",
+            "name": "عینک فرهنگ - شعبه خیابان کاشانی (آیت‌الله عبادی)",
+            "image": "assets/images/hero-eyewear.jpg",
+            "telephone": "+98-51-32220000",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "خیابان آیت‌الله عبادی، بین شهید محسن کاشانی و عبادی ۱۳",
+              "addressLocality": "مشهد",
+              "addressRegion": "خراسان رضوی",
+              "addressCountry": "IR"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 36.3106,
+              "longitude": 59.6054
+            },
+            "openingHours": "Sa-Th 09:30-13:30, 16:30-21:00"
+          },
+          {
+            "@type": "Optician",
+            "name": "عینک فرهنگ - شعبه بلوار معلم",
+            "image": "assets/images/about-store.jpg",
+            "telephone": "+98-51-36000000",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "بلوار معلم",
+              "addressLocality": "مشهد",
+              "addressRegion": "خراسان رضوی",
+              "addressCountry": "IR"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 36.3228,
+              "longitude": 59.5142
+            },
+            "openingHours": "Sa-Th 10:00-13:30, 16:30-21:30"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="brand" aria-label="صفحه اصلی عینک فرهنگ">
+          <span class="brand-mark">ف</span>
+          <span>عینک فرهنگ</span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          منو
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="منوی اصلی">
+          <a href="#hero">خانه</a>
+          <a href="#about">درباره ما</a>
+          <a href="#products">محصولات</a>
+          <a href="#care">مراقبت از عینک</a>
+          <a href="#branches">شعبه‌ها و نقشه</a>
+        </nav>
+
+        <a href="#branches" class="btn btn-primary btn-sm header-cta">مسیریابی شعبه‌ها</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow">عینک فرهنگ مشهد | ۲ شعبه فعال</span>
+            <h1>اصالت در دید،<br />سادگی در استایل</h1>
+            <p class="hero-desc">
+              مجموعه‌ای منتخب از عینک‌های آفتابی، فریم‌های طبی و عدسی‌های تخصصی با مشاوره حضوری
+              و خدمات دقیق در <strong>خیابان کاشانی</strong> و شعبه جدید <strong>بلوار معلم</strong>.
+            </p>
+            <div class="hero-actions">
+              <a href="#branches" class="btn btn-primary">مشاهده شعبه‌ها و نقشه</a>
+              <a href="#products" class="btn btn-outline">معرفی محصولات</a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="assets/images/hero-eyewear.jpg"
+              alt="عینک آفتابی و طبی منتخب در فروشگاه عینک فرهنگ مشهد"
+              width="900"
+              height="620"
+            />
+            <div class="hero-badge">
+              <strong>شعبه جدید بلوار معلم افتتاح شد</strong>
+              <span>آماده پذیرش و مشاوره حضوری</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="container split-grid">
+          <div class="split-content">
+            <span class="eyebrow">چند کلام درباره ما</span>
+            <h2>همراه مطمئن شما برای دید شفاف و انتخاب درست</h2>
+            <p>
+              «عینک فرهنگ» فعالیت خود را در مشهد از شعبه خیابان کاشانی (آیت‌الله عبادی) آغاز کرد
+              و با تمرکز بر کیفیت فریم‌ها، دقت در ساخت عدسی‌های طبی و برخورد حرفه‌ای، اعتماد مشتریان را جلب کرده است.
+            </p>
+            <p>
+              اکنون با افتتاح <strong>شعبه دوم در بلوار معلم</strong>، دسترسی شما به مجموعه‌های به‌روز
+              عینک طبی و آفتابی، خدمات تنظیم و تعمیرات تخصصی ساده‌تر و سریع‌تر شده است.
+            </p>
+            <a href="#branches" class="btn btn-accent">آدرس و مسیر هر دو شعبه</a>
+          </div>
+
+          <div class="split-media">
+            <img
+              src="assets/images/about-store.jpg"
+              alt="فضای داخلی فروشگاه عینک فرهنگ مشهد"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Editorial -->
+      <section id="featured" class="section section-muted">
+        <div class="container split-grid">
+          <div class="split-media">
+            <img
+              src="assets/images/feature-editorial.jpg"
+              alt="کلکسیون استات مشکی و خدمات تخصصی عدسی عینک فرهنگ"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="split-content">
+            <span class="eyebrow">انتخاب تخصصی</span>
+            <h2>متناسب با فرم صورت و نیاز روزمره شما</h2>
+            <p>
+              هر فریم و عدسی بر اساس سبک استفاده شما — از رانندگی و کار با نمایشگر تا استفاده رسمی
+              و آفتابی — با حوصله و دقت انتخاب می‌شود.
+            </p>
+            <ul class="check-list">
+              <li>تنوع گسترده فریم‌های طبی و آفتابی سبک و استاندارد</li>
+              <li>مشاوره حضوری انتخاب فریم بر اساس فرم صورت</li>
+              <li>ساخت دقیق عدسی‌های آنتی‌رفلکس، بلوکنترل و تدریجی</li>
+              <li>خدمات تنظیم، سرویس و تعمیرات عینک در هر دو شعبه</li>
+            </ul>
+            <a href="#products" class="btn btn-outline">مرور دسته‌بندی محصولات</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Products Showcase (No Cart / No Checkout) -->
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">مجموعه عینک فرهنگ</span>
+            <h2>منتخب محصولات و خدمات</h2>
+            <p>
+              برای پرو حضوری مدل‌های جدید و دریافت مشاوره، به نزدیک‌ترین شعبه عینک فرهنگ در مشهد سر بزنید.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="فیلتر دسته‌بندی محصولات">
+            <button class="filter-btn is-active" type="button" data-filter="all">همه موارد</button>
+            <button class="filter-btn" type="button" data-filter="optical">عینک طبی</button>
+            <button class="filter-btn" type="button" data-filter="sunglasses">عینک آفتابی</button>
+            <button class="filter-btn" type="button" data-filter="lenses">عدسی و خدمات</button>
+          </div>
+
+          <div id="products-grid" class="products-grid"></div>
+        </div>
+      </section>
+
+      <!-- Care Tips -->
+      <section id="care" class="section section-muted">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">راهنمای نگهداری</span>
+            <h2>چطور عمر و شفافیت عینک خود را بیشتر کنیم؟</h2>
+          </div>
+
+          <div class="care-grid">
+            <article class="care-card">
+              <span class="care-num">۰۱</span>
+              <h3>شست‌وشوی اصولی</h3>
+              <p>همیشه از اسپری مخصوص و دستمال میکروفایبر تمیز استفاده کنید تا پوشش آنتی‌رفلکس عدسی خط نیفتد.</p>
+            </article>
+            <article class="care-card">
+              <span class="care-num">۰۲</span>
+              <h3>قرار دادن در قاب محافظ</h3>
+              <p>عینک را بدون قاب داخل کیف یا داشبورد خودرو نگذارید؛ گرمای مستقیم به فریم و پوشش عدسی آسیب می‌زند.</p>
+            </article>
+            <article class="care-card">
+              <span class="care-num">۰۳</span>
+              <h3>سرویس دوره‌ای رایگان</h3>
+              <p>اگر دسته یا پد بینی عینک شل شد، در هر دو شعبه کاشانی و بلوار معلم تنظیم و سرویس آن را انجام می‌دهیم.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Branches & Interactive Map -->
+      <section id="branches" class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">شعبه‌های عینک فرهنگ در مشهد</span>
+            <h2>آدرس، تماس و مسیریابی روی نقشه</h2>
+            <p>
+              روی هر شعبه کلیک کنید تا موقعیت دقیق آن روی نقشه نمایش داده شود، یا مستقیم از دکمه‌های
+              <strong>نشان</strong>، <strong>بلد</strong> و <strong>گوگل مپ</strong> مسیریابی کنید.
+            </p>
+          </div>
+
+          <div class="branches-layout">
+            <div id="branch-cards" class="branch-cards"></div>
+
+            <div class="map-panel">
+              <div class="map-toolbar">
+                <span id="map-status">موقعیت هر دو شعبه عینک فرهنگ در مشهد</span>
+                <span>کلیک روی کارت‌ها = زوم</span>
+              </div>
+              <div id="branches-map" aria-label="نقشه تعاملی شعبه‌های عینک فرهنگ مشهد"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="section section-muted">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">نظرات مشتریان</span>
+            <h2>تجربه همراهان عینک فرهنگ</h2>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <p>«تنوع فریم‌های سبک خیلی خوب بود و با حوصله کمک کردن مدلی انتخاب کنم که دقیقاً به صورتم بیاد.»</p>
+              <span class="testimonial-author">مشتری شعبه خیابان کاشانی</span>
+            </article>
+            <article class="testimonial-card">
+              <p>«خیلی خوشحالم که شعبه بلوار معلم هم باز شده؛ هم دسترسیش برای غرب مشهد عالیه هم محیطش خیلی شیک و منظمه.»</p>
+              <span class="testimonial-author">مشتری شعبه بلوار معلم</span>
+            </article>
+            <article class="testimonial-card">
+              <p>«عدسی بلوکنترل رو خیلی دقیق تحویل گرفتم و تنظیم فریم هم عالی انجام شد. قطعاً دوباره برمی‌گردم.»</p>
+              <span class="testimonial-author">مراجعه‌کننده خدمات تخصصی</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Trust Features (mirroring Astra Eyewear Store 04 bottom row) -->
+      <section class="section">
+        <div class="container trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">✦</div>
+            <h3>اصالت و کیفیت تضمینی</h3>
+            <p>ارائه فریم‌ها و عدسی‌های استاندارد با شفافیت کامل درباره ویژگی‌ها و نوع پوشش.</p>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">◎</div>
+            <h3>ساخت دقیق و تخصصی</h3>
+            <p>تطابق کامل نسخه با عدسی و تنظیم دقیق فریم روی صورت برای نهایت راحتی دید.</p>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">⌖</div>
+            <h3>۲ شعبه فعال در مشهد</h3>
+            <p>حضور در شرق و غرب مشهد (خیابان کاشانی و بلوار معلم) برای دسترسی آسان‌تر شما.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>عینک فرهنگ مشهد</h4>
+            <p>
+              ارائه‌دهنده انواع عینک‌های طبی، آفتابی، عدسی‌های تخصصی و خدمات تنظیم و تعمیرات
+              در دو شعبه خیابان کاشانی (آیت‌الله عبادی) و بلوار معلم.
+            </p>
+          </div>
+
+          <div>
+            <h4>دسترسی سریع</h4>
+            <ul class="footer-links">
+              <li><a href="#hero">خانه</a></li>
+              <li><a href="#about">درباره ما</a></li>
+              <li><a href="#products">محصولات و خدمات</a></li>
+              <li><a href="#branches">شعبه‌ها و نقشه</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>اطلاعات شعبه‌ها</h4>
+            <ul class="footer-links">
+              <li>شعبه ۱: مشهد، خیابان آیت‌الله عبادی، بین کاشانی و عبادی ۱۳</li>
+              <li>شعبه ۲: مشهد، بلوار معلم (شعبه جدید)</li>
+              <li>تلفن شعبه کاشانی: <a href="tel:+985132220000">۰۵۱-۳۲۲۲۰۰۰۰</a></li>
+              <li>تلفن شعبه معلم: <a href="tel:+985136000000">۰۵۱-۳۶۰۰۰۰۰۰</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© ۱۴۰۵ عینک فرهنگ مشهد — تمامی حقوق محفوظ است.</span>
+          <span>طراحی تک‌صفحه‌ای سبک و بهینه‌شده برای سئوی محلی</span>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
