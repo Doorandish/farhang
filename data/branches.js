@@ -8,13 +8,13 @@ export const BRANCHES = [
     phone: '۰۵۱-۳۲۲۲۰۰۰۰',
     phoneHref: 'tel:+985132220000',
     hours: 'شنبه تا پنجشنبه | ۹:۳۰ تا ۱۳:۳۰ و ۱۶:۳۰ تا ۲۱:۰۰',
-    coords: [36.3106, 59.6054],
+    coords: [36.303, 59.614],
     isNew: false,
-    note: 'آدرس و شماره تماس نمونه است؛ قبل از انتشار نهایی با اطلاعات دقیق جایگزین شود.',
+    note: 'لینک و مختصات از نشان به‌روزرسانی شد؛ شماره تماس و ساعت دقیق را جایگزین کنید.',
     links: {
-      neshan: 'https://neshan.org/maps/@36.3106,59.6054,16z',
+      neshan: 'https://neshan.org/maps/places/f967ff9803fdc52dc4fe1f0515991a61#c36.303-59.614-15z-0p',
       balad: 'https://balad.ir/search?query=عینک+فرهنگ+مشهد',
-      googleMaps: 'https://www.google.com/maps/search/?api=1&query=36.3106,59.6054'
+      googleMaps: 'https://www.google.com/maps/search/?api=1&query=36.303,59.614'
     }
   },
   {
@@ -26,13 +26,13 @@ export const BRANCHES = [
     phone: '۰۵۱-۳۶۰۰۰۰۰۰',
     phoneHref: 'tel:+985136000000',
     hours: 'شنبه تا پنجشنبه | ۱۰:۰۰ تا ۱۳:۳۰ و ۱۶:۳۰ تا ۲۱:۳۰',
-    coords: [36.3228, 59.5142],
+    coords: [36.329, 59.528],
     isNew: true,
-    note: 'شعبه جدید عینک فرهنگ — مختصات، پلاک و شماره دقیق را در data/branches.js به‌روزرسانی کنید.',
+    note: 'لینک و مختصات از نشان به‌روزرسانی شد؛ پلاک، شماره تماس و ساعت دقیق را در data/branches.js وارد کنید.',
     links: {
-      neshan: 'https://neshan.org/maps/@36.3228,59.5142,16z',
+      neshan: 'https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p',
       balad: 'https://balad.ir/search?query=بلوار+معلم+مشهد',
-      googleMaps: 'https://www.google.com/maps/search/?api=1&query=36.3228,59.5142'
+      googleMaps: 'https://www.google.com/maps/search/?api=1&query=36.329,59.528'
     }
   }
 ];
