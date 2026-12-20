@@ -7,7 +7,7 @@ export const BRANCHES = [
     address: 'مشهد، آزادشهر، بلوار معلم، بین معلم ۱۵ و ۱۷',
     phone: '۰۵۱-۳۶۰۵۸۹۰۶',
     phoneHref: 'tel:+985136058906',
-    mobile: '۰۹۱۵-۳۹۰۰۹۱۱',
+    mobile: '۰۹۱۵۳۹۰۰۹۱۱',
     mobileHref: 'tel:+989153900911',
     hours: '۹:۳۰ تا ۲۳:۰۰',
     rating: '۵.۰ از ۵ در نشان (۲ رأی)',
