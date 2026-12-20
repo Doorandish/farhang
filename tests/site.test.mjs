@@ -6,28 +6,38 @@ import path from 'node:path';
 const rootDir = path.resolve(import.meta.dirname, '..');
 const read = (relPath) => fs.readFileSync(path.join(rootDir, relPath), 'utf8');
 
-test('index.html exists, uses Persian RTL metadata and SEO tags', () => {
+test('index.html exists, uses Persian RTL metadata and SEO tags for Moallem branch', () => {
   const html = read('index.html');
   assert.match(html, /<html[^>]*lang="fa"[^>]*dir="rtl"/i, 'HTML must be lang="fa" dir="rtl"');
-  assert.match(html, /<title>.*عینک فرهنگ.*مشهد.*<\/title>/i, 'Title must target عینک فرهنگ مشهد');
+  assert.match(html, /<title>.*عینک فرهنگ.*بلوار معلم.*<\/title>/i, 'Title must highlight عینک فرهنگ و بلوار معلم');
   assert.match(html, /name="description"/i, 'Meta description is required');
   assert.match(html, /property="og:title"/i, 'OpenGraph title is required');
 });
 
-test('index.html contains valid LocalBusiness JSON-LD schema for both branches', () => {
+test('hero highlights the new Moallem branch with a dedicated address card', () => {
+  const html = read('index.html');
+  const heroMatch = html.match(/<section id="hero"[\s\S]*?<\/section>/i);
+  assert.ok(heroMatch, 'Hero section must exist');
+  const hero = heroMatch[0];
+  assert.match(hero, /hero-branch-card/i, 'Hero must include styled hero-branch-card');
+  assert.match(hero, /بلوار معلم، بین میدان معلم و سروش، پلاک ۱۶۹/, 'Hero must display exact Moallem address');
+  assert.match(hero, /۰۵۱-۳۶۰۵۸۹۰۶|36058906/, 'Hero must include Moallem phone');
+});
+
+test('index.html contains valid LocalBusiness JSON-LD schema focused on Moallem branch', () => {
   const html = read('index.html');
   const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i);
   assert.ok(match, 'JSON-LD script block must exist');
   const data = JSON.parse(match[1]);
   const graph = Array.isArray(data['@graph']) ? data['@graph'] : [data];
   const opticians = graph.filter((item) => item['@type'] === 'Optician' || item['@type'] === 'LocalBusiness');
-  assert.equal(opticians.length, 2, 'Must define exactly 2 Optician/LocalBusiness branches in schema');
-  const addresses = opticians.map((o) => JSON.stringify(o.address || '')).join(' ');
-  assert.match(addresses, /کاشانی|عبادی/, 'Schema must include Kashani/Ebadi branch');
+  assert.equal(opticians.length, 1, 'Must focus JSON-LD Optician entity on the Moallem branch');
+  const addresses = JSON.stringify(opticians[0].address || '');
   assert.match(addresses, /معلم/, 'Schema must include Moallem branch');
+  assert.doesNotMatch(addresses, /عبادی|کاشانی/, 'Schema should not include Kashani branch address');
 });
 
-test('index.html covers core Astra Eyewear Store 04 adapted sections without shopping cart', () => {
+test('index.html covers adapted sections without shopping cart or Kashani branch details', () => {
   const html = read('index.html');
   assert.match(html, /id="hero"/i, 'Hero section missing');
   assert.match(html, /id="about"/i, 'About section missing');
@@ -36,22 +46,23 @@ test('index.html covers core Astra Eyewear Store 04 adapted sections without sho
   assert.match(html, /id="care"/i, 'Eyewear care section missing');
   assert.match(html, /id="branches"/i, 'Branches & map section missing');
   assert.match(html, /id="branches-map"/i, 'Interactive map container missing');
-  assert.doesNotMatch(html, /کلیک روی کارت‌ها = زوم|map-toolbar/i, 'Map toolbar label must be removed');
   assert.match(html, /id="testimonials"/i, 'Testimonials section missing');
+  assert.doesNotMatch(html, /کلیک روی کارت‌ها = زوم|map-toolbar/i, 'Map toolbar label must be removed');
   assert.doesNotMatch(html, /add-to-cart|سبد خرید|تسویه حساب/i, 'Should not include e-commerce cart controls');
+  assert.doesNotMatch(html, /32217149|۳۲۲۱۷۱۴۹|عبادی ۱۲/, 'Must not show Kashani branch phone or street address');
 });
 
-test('branches data module exports both Mashhad branches with routing links', async () => {
+test('branches data module exports only the Moallem branch with Mashhad routing links', async () => {
   const mod = await import('../data/branches.js');
   assert.ok(Array.isArray(mod.BRANCHES), 'BRANCHES array must be exported');
-  assert.equal(mod.BRANCHES.length, 2, 'Must have 2 branches');
-  for (const branch of mod.BRANCHES) {
-    assert.ok(branch.id && branch.name && branch.address && branch.phone, `Incomplete branch: ${branch.id}`);
-    assert.ok(Array.isArray(branch.coords) && branch.coords.length === 2, `Missing coords for ${branch.id}`);
-    assert.ok(branch.links?.neshan && branch.links?.balad && branch.links?.googleMaps, `Missing map links for ${branch.id}`);
-    assert.match(branch.links.balad, /^https:\/\/balad\.ir\/location\?latitude=36\./, `Balad link must use Mashhad coordinates: ${branch.links.balad}`);
-    assert.doesNotMatch(branch.links.balad, /\/search\?query=/, 'Balad link must not use unsupported /search?query= URL');
-  }
+  assert.equal(mod.BRANCHES.length, 1, 'Must contain only the Moallem branch');
+  const branch = mod.BRANCHES[0];
+  assert.equal(branch.id, 'moallem', 'Only branch must be moallem');
+  assert.match(branch.address, /بلوار معلم/, 'Address must be Moallem Blvd');
+  assert.ok(Array.isArray(branch.coords) && branch.coords.length === 2, 'Missing coords');
+  assert.ok(branch.links?.neshan && branch.links?.balad && branch.links?.googleMaps, 'Missing map links');
+  assert.match(branch.links.balad, /^https:\/\/balad\.ir\/location\?latitude=36\./, 'Balad link must use Mashhad coordinates');
+  assert.doesNotMatch(branch.links.balad, /\/search\?query=/, 'Balad link must not use unsupported /search?query= URL');
 });
 
 test('products data module exports showcase items without price checkout', async () => {

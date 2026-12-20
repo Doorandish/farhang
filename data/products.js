@@ -37,7 +37,7 @@ export const PRODUCTS = [
     category: 'sunglasses',
     categoryLabel: 'آفتابی',
     image: 'assets/images/hero-eyewear.jpg',
-    description: 'انتخاب‌های تازه و به‌روز فصل برای آقایان و بانوان؛ موجود جهت پرو حضوری در هر دو شعبه کاشانی و بلوار معلم.'
+    description: 'انتخاب‌های تازه و به‌روز فصل برای آقایان و بانوان؛ موجود جهت پرو حضوری در شعبه جدید بلوار معلم.'
   },
   {
     id: 'care-service',

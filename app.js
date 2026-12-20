@@ -84,7 +84,9 @@ function initMap() {
     return () => {};
   }
 
-  const map = window.L.map(mapEl, { scrollWheelZoom: false }).setView([36.3167, 59.56], 12);
+  const initialCenter = BRANCHES[0]?.coords || [36.329, 59.528];
+  const initialZoom = BRANCHES.length === 1 ? 16 : 12;
+  const map = window.L.map(mapEl, { scrollWheelZoom: false }).setView(initialCenter, initialZoom);
 
   window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
@@ -98,8 +100,8 @@ function initMap() {
     const marker = window.L.marker(branch.coords)
       .addTo(map)
       .bindPopup(
-        `<div style="font-family: Vazirmatn, sans-serif; direction: rtl; text-align: right; min-width: 180px;">
-          <strong>${branch.name}</strong><br/>
+        `<div style="font-family: Vazirmatn, sans-serif; direction: rtl; text-align: right; min-width: 190px;">
+          <strong>عینک فرهنگ — ${branch.name}</strong><br/>
           <span style="font-size: 12px; color: #52525b;">${branch.address}</span>
         </div>`
       );
@@ -109,6 +111,8 @@ function initMap() {
 
   if (bounds.length > 1) {
     map.fitBounds(bounds, { padding: [45, 45] });
+  } else if (BRANCHES.length === 1) {
+    markers.get(BRANCHES[0].id)?.openPopup();
   }
 
   return (branchId) => {

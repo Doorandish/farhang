@@ -1,23 +1,5 @@
 export const BRANCHES = [
   {
-    id: 'kashani',
-    badge: 'شعبه اول',
-    name: 'شعبه آیت‌الله کاشانی (عبادی)',
-    shortName: 'شعبه کاشانی',
-    address: 'مشهد، آیت‌الله عبادی، بین شهید محسن کاشانی و عبادی ۱۲',
-    phone: '۰۵۱-۳۲۲۱۷۱۴۹',
-    phoneHref: 'tel:+985132217149',
-    hours: '۹:۳۰ تا ۲۲:۰۰',
-    rating: '۴.۸ از ۵ در نشان (۳۲ رأی)',
-    coords: [36.303, 59.614],
-    isNew: false,
-    links: {
-      neshan: 'https://neshan.org/maps/places/f967ff9803fdc52dc4fe1f0515991a61#c36.303-59.614-15z-0p',
-      balad: 'https://balad.ir/location?latitude=36.303&longitude=59.614&zoom=17',
-      googleMaps: 'https://www.google.com/maps/search/?api=1&query=36.303,59.614'
-    }
-  },
-  {
     id: 'moallem',
     badge: 'شعبه جدید',
     name: 'شعبه بلوار معلم',
