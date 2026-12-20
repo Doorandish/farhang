@@ -9,13 +9,22 @@
       content="عینک فرهنگ مشهد با دو شعبه فعال در خیابان کاشانی (آیت‌الله عبادی) و بلوار معلم. عرضه انواع عینک طبی، آفتابی، عدسی‌های تخصصی و تعمیرات حرفه‌ای با مشاوره حضوری."
     />
     <meta name="keywords" content="عینک فرهنگ, عینک فرهنگ مشهد, عینک فرهنگ بلوار معلم, عینک فرهنگ کاشانی, عینک فروشی مشهد" />
-    <meta property="og:title" content="عینک فرهنگ مشهد | شعبه کاشانی و بلوار معلم" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="عینک فرهنگ مشهد" />
+    <meta property="og:site_name" content="عینک فرهنگ مشهد" />
+    <meta property="og:title" content="عینک فرهنگ مشهد | شعبه آیت‌الله کاشانی و بلوار معلم" />
     <meta
       property="og:description"
       content="معرفی محصولات و خدمات تخصصی عینک فرهنگ در دو شعبه مشهد همراه با آدرس دقیق، شماره تماس و مسیریابی مستقیم در نشان، بلد و گوگل مپ."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fa_IR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="عینک فرهنگ مشهد | شعبه کاشانی و بلوار معلم" />
+    <meta
+      name="twitter:description"
+      content="آدرس، تلفن، ساعات کاری و مسیریابی دو شعبه عینک فرهنگ در مشهد (خیابان کاشانی/عبادی و بلوار معلم)."
+    />
     <meta name="theme-color" content="#faf8f5" />
 
     <!-- Vazirmatn Font -->
@@ -36,16 +45,33 @@
 
     <link rel="stylesheet" href="styles.css" />
 
-    <!-- LocalBusiness / Optician Structured Data for BOTH Mashhad Branches -->
+    <!-- LocalBusiness / Optician / Organization / FAQ Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "Organization",
+            "name": "عینک فرهنگ مشهد",
+            "alternateName": ["Farhang Optics", "عینک فرهنگ"],
+            "description": "فروشگاه تخصصی عینک طبی، آفتابی، عدسی و خدمات تعمیرات عینک با دو شعبه فعال در مشهد (خیابان آیت‌الله کاشانی/عبادی و بلوار معلم).",
+            "sameAs": [
+              "https://neshan.org/maps/places/f967ff9803fdc52dc4fe1f0515991a61#c36.303-59.614-15z-0p",
+              "https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p"
+            ]
+          },
+          {
             "@type": "Optician",
             "name": "عینک فرهنگ - شعبه آیت‌الله کاشانی (عبادی)",
             "image": "assets/images/hero-eyewear.jpg",
             "telephone": "+98-51-32217149",
+            "hasMap": "https://neshan.org/maps/places/f967ff9803fdc52dc4fe1f0515991a61#c36.303-59.614-15z-0p",
+            "sameAs": "https://neshan.org/maps/places/f967ff9803fdc52dc4fe1f0515991a61#c36.303-59.614-15z-0p",
+            "priceRange": "$$",
+            "areaServed": {
+              "@type": "City",
+              "name": "مشهد"
+            },
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "آیت‌الله عبادی، بین شهید محسن کاشانی و عبادی ۱۲",
@@ -58,13 +84,34 @@
               "latitude": 36.303,
               "longitude": 59.614
             },
-            "openingHours": "09:30-22:00"
+            "openingHours": "09:30-22:00",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "09:30",
+                "closes": "22:00"
+              }
+            ],
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.8",
+              "reviewCount": "32",
+              "bestRating": "5"
+            }
           },
           {
             "@type": "Optician",
             "name": "عینک فرهنگ - شعبه بلوار معلم",
             "image": "assets/images/about-store.jpg",
-            "telephone": "+98-51-36058906",
+            "telephone": ["+98-51-36058906", "+98-915-3900911"],
+            "hasMap": "https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p",
+            "sameAs": "https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p",
+            "priceRange": "$$",
+            "areaServed": {
+              "@type": "City",
+              "name": "مشهد"
+            },
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "بلوار معلم، بین میدان معلم و سروش، پلاک ۱۶۹ (محله سید رضی)",
@@ -77,7 +124,58 @@
               "latitude": 36.329,
               "longitude": 59.528
             },
-            "openingHours": "09:30-23:00"
+            "openingHours": "09:30-23:00",
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "09:30",
+                "closes": "23:00"
+              }
+            ],
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "5.0",
+              "reviewCount": "2",
+              "bestRating": "5"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "آدرس شعبه اول عینک فرهنگ (خیابان کاشانی) کجاست؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "مشهد، آیت‌الله عبادی، بین شهید محسن کاشانی و عبادی ۱۲. شماره تماس: ۰۵۱-۳۲۲۱۷۱۴۹."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "آدرس شعبه جدید عینک فرهنگ در بلوار معلم کجاست؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "مشهد، بلوار معلم، بین میدان معلم و سروش، پلاک ۱۶۹ (محله سید رضی). تلفن ثابت: ۰۵۱-۳۶۰۵۸۹۰۶ و موبایل: ۰۹۱۵-۳۹۰۰۹۱۱."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "ساعت کاری شعبه‌های عینک فرهنگ مشهد چه زمانی است؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "شعبه آیت‌الله کاشانی از ساعت ۹:۳۰ تا ۲۲:۰۰ و شعبه بلوار معلم از ساعت ۹:۳۰ تا ۲۳:۰۰ فعال هستند."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "در عینک فرهنگ چه محصولات و خدماتی ارائه می‌شود؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "انواع عینک آفتابی و فریم‌های طبی، ساخت تخصصی عدسی‌های آنتی‌رفلکس، بلوکنترل و تدریجی و همچنین خدمات تنظیم و تعمیرات عینک در هر دو شعبه ارائه می‌شود."
+                }
+              }
+            ]
           }
         ]
       }
@@ -119,7 +217,7 @@
         <div class="container hero-grid">
           <div class="hero-content">
             <span class="eyebrow">عینک فرهنگ مشهد | ۲ شعبه فعال</span>
-            <h1>اصالت در دید،<br />سادگی در استایل</h1>
+            <h1>عینک فرهنگ مشهد<br />اصالت در دید و استایل</h1>
             <p class="hero-desc">
               مجموعه‌ای منتخب از عینک‌های آفتابی، فریم‌های طبی و عدسی‌های تخصصی با مشاوره حضوری
               و خدمات دقیق در <strong>خیابان کاشانی</strong> و شعبه جدید <strong>بلوار معلم</strong>.
@@ -136,6 +234,7 @@
               alt="عینک آفتابی و طبی منتخب در فروشگاه عینک فرهنگ مشهد"
               width="900"
               height="620"
+              fetchpriority="high"
             />
             <div class="hero-badge">
               <strong>شعبه جدید بلوار معلم افتتاح شد</strong>
@@ -298,6 +397,35 @@
               <p>«عدسی بلوکنترل رو خیلی دقیق تحویل گرفتم و تنظیم فریم هم عالی انجام شد. قطعاً دوباره برمی‌گردم.»</p>
               <span class="testimonial-author">مراجعه‌کننده خدمات تخصصی</span>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ (matches FAQPage JSON-LD schema for Rich Results) -->
+      <section id="faq" class="section section-muted">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">سوالات متداول</span>
+            <h2>پاسخ سریع درباره شعبه‌ها و خدمات عینک فرهنگ</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>آدرس شعبه اول عینک فرهنگ (خیابان کاشانی) کجاست؟</summary>
+              <p>مشهد، آیت‌الله عبادی، بین شهید محسن کاشانی و عبادی ۱۲. شماره تماس: <a href="tel:+985132217149">۰۵۱-۳۲۲۱۷۱۴۹</a>.</p>
+            </details>
+            <details class="faq-item">
+              <summary>آدرس شعبه جدید عینک فرهنگ در بلوار معلم کجاست؟</summary>
+              <p>مشهد، بلوار معلم، بین میدان معلم و سروش، پلاک ۱۶۹ (محله سید رضی). تلفن ثابت: <a href="tel:+985136058906">۰۵۱-۳۶۰۵۸۹۰۶</a> و موبایل: <a href="tel:+989153900911">۰۹۱۵-۳۹۰۰۹۱۱</a>.</p>
+            </details>
+            <details class="faq-item">
+              <summary>ساعت کاری شعبه‌های عینک فرهنگ مشهد چه زمانی است؟</summary>
+              <p>شعبه آیت‌الله کاشانی از ساعت ۹:۳۰ تا ۲۲:۰۰ و شعبه بلوار معلم از ساعت ۹:۳۰ تا ۲۳:۰۰ فعال هستند.</p>
+            </details>
+            <details class="faq-item">
+              <summary>در عینک فرهنگ چه محصولات و خدماتی ارائه می‌شود؟</summary>
+              <p>انواع عینک آفتابی و فریم‌های طبی، ساخت تخصصی عدسی‌های آنتی‌رفلکس، بلوکنترل و تدریجی و همچنین خدمات تنظیم و تعمیرات عینک در هر دو شعبه ارائه می‌شود.</p>
+            </details>
           </div>
         </div>
       </section>

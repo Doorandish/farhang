@@ -74,3 +74,28 @@ test('all referenced local images exist in assets/images', () => {
     assert.ok(fs.existsSync(full), `Missing local image file: ${rel}`);
   }
 });
+
+test('technical and local SEO tags, FAQ schema, and gzip are configured', () => {
+  const html = read('index.html');
+  assert.match(html, /name="robots"[^>]*index,\s*follow/i, 'Robots meta must allow index, follow');
+  assert.match(html, /name="twitter:card"/i, 'Twitter card meta required');
+  assert.match(html, /<h1[^>]*>[\s\S]*عینک فرهنگ[\s\S]*<\/h1>/i, 'H1 must include brand name عینک فرهنگ');
+  assert.match(html, /id="faq"/i, 'Visible FAQ section required to match FAQPage schema');
+  assert.match(html, /fetchpriority="high"/i, 'Hero image should set fetchpriority=high for LCP');
+
+  const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i);
+  const data = JSON.parse(match[1]);
+  const graph = data['@graph'] || [];
+  assert.ok(graph.some((n) => n['@type'] === 'Organization'), 'JSON-LD must include Organization');
+  assert.ok(graph.some((n) => n['@type'] === 'FAQPage'), 'JSON-LD must include FAQPage');
+
+  const opticians = graph.filter((n) => n['@type'] === 'Optician');
+  for (const shop of opticians) {
+    assert.ok(shop.hasMap, `Optician missing hasMap: ${shop.name}`);
+    assert.ok(shop.openingHoursSpecification, `Optician missing openingHoursSpecification: ${shop.name}`);
+    assert.ok(shop.aggregateRating?.ratingValue, `Optician missing aggregateRating: ${shop.name}`);
+  }
+
+  const nginx = read('nginx.conf');
+  assert.match(nginx, /gzip\s+on;/i, 'nginx.conf should enable gzip for Core Web Vitals');
+});
