@@ -13,7 +13,7 @@ export const BRANCHES = [
     isNew: false,
     links: {
       neshan: 'https://neshan.org/maps/places/f967ff9803fdc52dc4fe1f0515991a61#c36.303-59.614-15z-0p',
-      balad: 'https://balad.ir/search?query=عینک+فرهنگ+مشهد',
+      balad: 'https://balad.ir/location?latitude=36.303&longitude=59.614&zoom=17',
       googleMaps: 'https://www.google.com/maps/search/?api=1&query=36.303,59.614'
     }
   },
@@ -33,7 +33,7 @@ export const BRANCHES = [
     isNew: true,
     links: {
       neshan: 'https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p',
-      balad: 'https://balad.ir/search?query=عینک+فرهنگ+بلوار+معلم+مشهد',
+      balad: 'https://balad.ir/location?latitude=36.329&longitude=59.528&zoom=17',
       googleMaps: 'https://www.google.com/maps/search/?api=1&query=36.329,59.528'
     }
   }

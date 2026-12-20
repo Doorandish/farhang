@@ -36,6 +36,7 @@ test('index.html covers core Astra Eyewear Store 04 adapted sections without sho
   assert.match(html, /id="care"/i, 'Eyewear care section missing');
   assert.match(html, /id="branches"/i, 'Branches & map section missing');
   assert.match(html, /id="branches-map"/i, 'Interactive map container missing');
+  assert.doesNotMatch(html, /کلیک روی کارت‌ها = زوم|map-toolbar/i, 'Map toolbar label must be removed');
   assert.match(html, /id="testimonials"/i, 'Testimonials section missing');
   assert.doesNotMatch(html, /add-to-cart|سبد خرید|تسویه حساب/i, 'Should not include e-commerce cart controls');
 });
@@ -48,6 +49,8 @@ test('branches data module exports both Mashhad branches with routing links', as
     assert.ok(branch.id && branch.name && branch.address && branch.phone, `Incomplete branch: ${branch.id}`);
     assert.ok(Array.isArray(branch.coords) && branch.coords.length === 2, `Missing coords for ${branch.id}`);
     assert.ok(branch.links?.neshan && branch.links?.balad && branch.links?.googleMaps, `Missing map links for ${branch.id}`);
+    assert.match(branch.links.balad, /^https:\/\/balad\.ir\/location\?latitude=36\./, `Balad link must use Mashhad coordinates: ${branch.links.balad}`);
+    assert.doesNotMatch(branch.links.balad, /\/search\?query=/, 'Balad link must not use unsupported /search?query= URL');
   }
 });
 

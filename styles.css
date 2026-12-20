@@ -526,21 +526,10 @@ p {
   flex-direction: column;
 }
 
-.map-toolbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0.85rem 1.15rem;
-  border-bottom: 1px solid var(--border);
-  background: #fcfaf7;
-  font-size: 0.88rem;
-  color: var(--ink-secondary);
-}
-
 #branches-map {
   width: 100%;
   flex: 1;
-  min-height: 380px;
+  min-height: 440px;
 }
 
 /* Trust row (3 icons like Astra template) */

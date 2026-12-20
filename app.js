@@ -80,9 +80,7 @@ function renderBranches(onSelect) {
 
 function initMap() {
   const mapEl = document.getElementById('branches-map');
-  const statusEl = document.getElementById('map-status');
   if (!mapEl || typeof window.L === 'undefined') {
-    if (statusEl) statusEl.textContent = 'برای مشاهده مسیر دقیق از دکمه‌های نشان، بلد یا گوگل مپ استفاده کنید.';
     return () => {};
   }
 
@@ -119,7 +117,6 @@ function initMap() {
     if (!branch || !marker) return;
     map.flyTo(branch.coords, 15, { duration: 0.7 });
     marker.openPopup();
-    if (statusEl) statusEl.textContent = `نمایش روی نقشه: ${branch.shortName}`;
   };
 }
 
