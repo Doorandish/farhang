@@ -20,7 +20,7 @@ test('hero highlights the new Moallem branch with a dedicated address card', () 
   assert.ok(heroMatch, 'Hero section must exist');
   const hero = heroMatch[0];
   assert.match(hero, /hero-branch-card/i, 'Hero must include styled hero-branch-card');
-  assert.match(hero, /بلوار معلم، بین میدان معلم و سروش، پلاک ۱۶۹/, 'Hero must display exact Moallem address');
+  assert.match(hero, /مشهد، آزادشهر، بلوار معلم، بین معلم ۱۵ و ۱۷/, 'Hero must display exact Moallem address');
   assert.match(hero, /۰۵۱-۳۶۰۵۸۹۰۶|36058906/, 'Hero must include Moallem phone');
   assert.match(hero, /ما اینجاییم/, 'Hero branch card must include ما اینجاییم button');
   assert.doesNotMatch(hero, /گوگل مپ|مسیریابی بلد|hero-branch-actions/, 'Old 3 routing buttons must be removed from hero card');
