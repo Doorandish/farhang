@@ -6,10 +6,10 @@ import path from 'node:path';
 const rootDir = path.resolve(import.meta.dirname, '..');
 const read = (relPath) => fs.readFileSync(path.join(rootDir, relPath), 'utf8');
 
-test('index.html exists, uses Persian RTL metadata and SEO tags for Moallem branch', () => {
+test('index.html exists, uses Persian RTL metadata and SEO tags for Azadshahr branch', () => {
   const html = read('index.html');
   assert.match(html, /<html[^>]*lang="fa"[^>]*dir="rtl"/i, 'HTML must be lang="fa" dir="rtl"');
-  assert.match(html, /<title>.*عینک فرهنگ.*بلوار معلم.*<\/title>/i, 'Title must highlight عینک فرهنگ و بلوار معلم');
+  assert.match(html, /<title>.*عینک فرهنگ.*آزادشهر.*<\/title>/i, 'Title must highlight عینک فرهنگ و آزادشهر');
   assert.match(html, /name="description"/i, 'Meta description is required');
   assert.match(html, /property="og:title"/i, 'OpenGraph title is required');
 });

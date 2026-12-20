@@ -2,8 +2,8 @@ export const BRANCHES = [
   {
     id: 'moallem',
     badge: 'شعبه جدید',
-    name: 'شعبه بلوار معلم',
-    shortName: 'شعبه بلوار معلم',
+    name: 'شعبه آزادشهر',
+    shortName: 'شعبه آزادشهر',
     address: 'مشهد، آزادشهر، بلوار معلم، بین معلم ۱۵ و ۱۷',
     phone: '۰۵۱-۳۶۰۵۸۹۰۶',
     phoneHref: 'tel:+985136058906',

@@ -1,4 +1,4 @@
-import { PRODUCTS } from './data/products.js?v=20261220-3';
+import { PRODUCTS } from './data/products.js?v=20261220-6';
 
 function renderProducts(filter = 'all') {
   const grid = document.getElementById('products-grid');

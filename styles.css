@@ -235,6 +235,14 @@ p {
   background: var(--bg-muted);
 }
 
+#care {
+  padding-bottom: 1.5rem;
+}
+
+#testimonials {
+  padding-top: 1.5rem;
+}
+
 .section-head {
   text-align: center;
   max-width: 640px;
@@ -757,6 +765,14 @@ p {
 
   .section {
     padding: 4.5rem 0;
+  }
+
+  #care {
+    padding-bottom: 2.25rem;
+  }
+
+  #testimonials {
+    padding-top: 2.25rem;
   }
 
   .care-grid,
