@@ -49,7 +49,7 @@ function renderBranches(onSelect) {
       </div>
       <div class="branch-meta">
         <div>📍 ${branch.address}</div>
-        <div>📞 <a href="${branch.phoneHref}" onclick="event.stopPropagation()">${branch.phone}</a></div>
+        <div>📞 <a href="${branch.phoneHref}" onclick="event.stopPropagation()">${branch.phone}</a>${branch.mobile ? ` · <a href="${branch.mobileHref}" onclick="event.stopPropagation()">${branch.mobile}</a>` : ''}</div>
         <div>🕒 ساعت کاری: ${branch.hours}</div>
         ${branch.rating ? `<div>⭐ ${branch.rating}</div>` : ''}
       </div>
