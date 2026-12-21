@@ -11,12 +11,19 @@
     <meta name="keywords" content="عینک فرهنگ, عینک فرهنگ مشهد, عینک فرهنگ آزادشهر, عینک فروشی آزادشهر مشهد, عینک فروشی بلوار معلم" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="author" content="عینک فرهنگ مشهد" />
+    <link rel="canonical" href="https://eynakefarhang.ir/" />
+    <meta name="geo.region" content="IR-09" />
+    <meta name="geo.placename" content="Mashhad" />
+    <meta name="geo.position" content="36.329;59.528" />
+    <meta name="ICBM" content="36.329, 59.528" />
     <meta property="og:site_name" content="عینک فرهنگ مشهد" />
+    <meta property="og:url" content="https://eynakefarhang.ir/" />
     <meta property="og:title" content="عینک فرهنگ مشهد | شعبه جدید آزادشهر" />
     <meta
       property="og:description"
       content="شعبه جدید عینک فرهنگ در مشهد، آزادشهر، بلوار معلم، بین معلم ۱۵ و ۱۷ افتتاح شد. مشاهده محصولات، ساعات کاری، شماره تماس و مسیریابی مستقیم در نشان."
     />
+    <meta property="og:image" content="https://eynakefarhang.ir/assets/images/hero-eyewear.jpg" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fa_IR" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -25,12 +32,14 @@
       name="twitter:description"
       content="آدرس، تلفن، ساعات کاری و مسیریابی شعبه جدید عینک فرهنگ در آزادشهر مشهد."
     />
+    <meta name="twitter:image" content="https://eynakefarhang.ir/assets/images/hero-eyewear.jpg" />
     <meta name="theme-color" content="#faf8f5" />
 
     <!-- Favicon & App Icons -->
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64x64.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
 
     <!-- Vazirmatn Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,16 +51,28 @@
 
     <link rel="stylesheet" href="styles.css?v=20261220-7" />
 
-    <!-- LocalBusiness / Optician / Organization / FAQ Structured Data -->
+    <!-- LocalBusiness / Optician / Organization / WebSite Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "WebSite",
+            "@id": "https://eynakefarhang.ir/#website",
+            "url": "https://eynakefarhang.ir/",
+            "name": "عینک فرهنگ مشهد",
+            "inLanguage": "fa-IR",
+            "publisher": {
+              "@id": "https://eynakefarhang.ir/#organization"
+            }
+          },
+          {
             "@type": "Organization",
+            "@id": "https://eynakefarhang.ir/#organization",
             "name": "عینک فرهنگ مشهد",
             "alternateName": ["Farhang Optics", "عینک فرهنگ"],
-            "logo": "assets/images/logo-mark.png",
+            "url": "https://eynakefarhang.ir/",
+            "logo": "https://eynakefarhang.ir/assets/images/logo-mark.png",
             "description": "فروشگاه تخصصی عینک طبی، آفتابی، عدسی و خدمات تعمیرات عینک در آزادشهر مشهد (بلوار معلم).",
             "sameAs": [
               "https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p"
@@ -59,8 +80,13 @@
           },
           {
             "@type": "Optician",
+            "@id": "https://eynakefarhang.ir/#azadshahr",
             "name": "عینک فرهنگ - شعبه آزادشهر",
-            "image": "assets/images/hero-eyewear.jpg",
+            "url": "https://eynakefarhang.ir/",
+            "image": "https://eynakefarhang.ir/assets/images/hero-eyewear.jpg",
+            "parentOrganization": {
+              "@id": "https://eynakefarhang.ir/#organization"
+            },
             "telephone": ["+98-51-36058906", "+98-915-3900911"],
             "hasMap": "https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p",
             "sameAs": "https://neshan.org/maps/places/5b060848bb78bce22b3bdb30087e6841#c36.329-59.528-20z-0p",

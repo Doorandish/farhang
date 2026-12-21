@@ -117,4 +117,14 @@ test('technical and local SEO tags and gzip are configured without FAQ', () => {
   assert.match(nginx, /gzip\s+on;/i, 'nginx.conf should enable gzip for Core Web Vitals');
   assert.match(html, /rel="icon"[^>]*favicon-32x32\.png/i, 'Favicon link is required');
   assert.match(html, /class="brand-logo"[^>]*logo-mark\.png/i, 'Header logo mark is required');
+  assert.match(html, /rel="canonical"[^>]*https:\/\/eynakefarhang\.ir\//i, 'Canonical URL must be locked to eynakefarhang.ir');
+  assert.match(html, /property="og:url"[^>]*https:\/\/eynakefarhang\.ir\//i, 'og:url must be set');
+  assert.match(html, /property="og:image"[^>]*https:\/\/eynakefarhang\.ir\/assets\/images\/hero-eyewear\.jpg/i, 'Absolute og:image is required');
+  assert.ok(graph.some((n) => n['@type'] === 'WebSite'), 'JSON-LD must include WebSite');
+
+  const robots = read('robots.txt');
+  const sitemap = read('sitemap.xml');
+  assert.match(robots, /https:\/\/eynakefarhang\.ir\/sitemap\.xml/, 'robots.txt must reference real domain sitemap');
+  assert.match(sitemap, /https:\/\/eynakefarhang\.ir\//, 'sitemap.xml must reference real domain');
+  assert.doesNotMatch(robots + sitemap + html, /example\.com/, 'No example.com placeholder may remain');
 });
